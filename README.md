@@ -52,8 +52,8 @@ docs/sample-plot.jpg             … 見本の画像
 
 1. このリポジトリの `loilonote-web` フォルダを ZIP にまとめます（ZIP の中に `loilonote-web/SKILL.md` が入る形）。
    ```sh
-   git clone https://github.com/aretarumakan/loilonote-web-tera.git
-   cd loilonote-web-tera
+   git clone https://github.com/aretarumakan/loilonote-web-TeraSkill.git
+   cd loilonote-web-TeraSkill
    zip -r loilonote-web.zip loilonote-web
    ```
 2. Claude の「設定」→「機能（Capabilities）」→「スキル」で ZIP をアップロードします。
@@ -62,9 +62,9 @@ docs/sample-plot.jpg             … 見本の画像
 ### Claude Code
 
 ```sh
-git clone https://github.com/aretarumakan/loilonote-web-tera.git
+git clone https://github.com/aretarumakan/loilonote-web-TeraSkill.git
 mkdir -p ~/.claude/skills
-cp -r loilonote-web-tera/loilonote-web ~/.claude/skills/
+cp -r loilonote-web-TeraSkill/loilonote-web ~/.claude/skills/
 ```
 
 プロジェクト単位で使う場合は、`<プロジェクト>/.claude/skills/` にコピーします。

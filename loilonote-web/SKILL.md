@@ -83,7 +83,7 @@ description: ロイロノート・スクールWeb版(loilonote.app)をブラウ�
 
 <!-- LN-GET:BEGIN（tools/build.mjs が書き換える） -->
 1. 別のタブで次の URL を開く（補助スクリプトの短縮版が JSON で表示される）。
-   `https://api.github.com/repos/aretarumakan/loilonote-web-tera/git/blobs/bc5fca280e3850101753a1a9fa7824663b9bd6cb`
+   `https://api.github.com/repos/aretarumakan/loilonote-web-TeraSkill/git/blobs/bc5fca280e3850101753a1a9fa7824663b9bd6cb`
 2. そのタブで実行する（1 行のまま）。
    ```js
    location.href = 'https://loilonote.app/robots.txt#' + encodeURIComponent(new TextDecoder().decode(Uint8Array.from(atob(JSON.parse(document.body.innerText).content.replace(/\s/g, '')), c => c.charCodeAt(0)))); 'ok'
@@ -412,6 +412,6 @@ Web版には公式のキーボード操作がある（設定は不要）。フ�
 
 ## 参考
 
-- リポジトリ（最新版・改善の提案）: https://github.com/aretarumakan/loilonote-web-tera
+- リポジトリ（最新版・改善の提案）: https://github.com/aretarumakan/loilonote-web-TeraSkill
 - 公式ヘルプ: https://help.loilonote.app/ （「ロイロノート・スクールの使い方」「授業案作成マニュアル」「授業案チェックリスト」「ロイロ認定ティーチャーになろう！」「Web版のキーボード操作」）
 - 非公式のスキルで、株式会社LoiLo とは関係ない。

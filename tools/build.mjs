@@ -41,7 +41,7 @@ const bytes = Buffer.from(code, 'utf8');
 const blob = createHash('sha1').update(`blob ${bytes.length}\0`).update(bytes).digest('hex');
 const get = [
   '1. 別のタブで次の URL を開く（補助スクリプトの短縮版が JSON で表示される）。',
-  '   `https://api.github.com/repos/aretarumakan/loilonote-web-tera/git/blobs/' + blob + '`',
+  '   `https://api.github.com/repos/aretarumakan/loilonote-web-TeraSkill/git/blobs/' + blob + '`',
   '2. そのタブで実行する（1 行のまま）。',
   '   ```js',
   "   location.href = 'https://loilonote.app/robots.txt#' + encodeURIComponent(new TextDecoder().decode(Uint8Array.from(atob(JSON.parse(document.body.innerText).content.replace(/\\s/g, '')), c => c.charCodeAt(0)))); 'ok'",

@@ -4,7 +4,7 @@
 
 ## 報告だけしたいとき
 
-[Issues](https://github.com/aretarumakan/loilonote-web-tera/issues) に次を書いてください。
+[Issues](https://github.com/aretarumakan/loilonote-web-TeraSkill/issues) に次を書いてください。
 
 - どの操作で（例: テキストカード作成、プロット図の組み立て、提出箱の確認）
 - 何が起きたか / スキルの手順とどう違ったか（エラーの文があればそのまま）
